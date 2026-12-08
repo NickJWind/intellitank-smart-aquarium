@@ -1,0 +1,15 @@
+# Credentials
+firmware/**/secrets.h
+
+# KiCad plot logs (contain local paths)
+hardware/pcb/**/report.txt
+
+# Build / IDE
+build/
+.vscode/
+.pio/
+
+# OS / OneDrive
+desktop.ini
+Thumbs.db
+.DS_Store
